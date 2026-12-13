@@ -170,7 +170,7 @@ export function Terminal({ onNavigate, isActive = true }: TerminalProps) {
       delay: MODULE_DELAY,
     },
     { action: "empty", count: 1, delay: 0 },
-    { action: "output", content: "Software & physical AI full stack covered.", delay: 0 },
+    { action: "output", content: "Full AI stack covered. Software & physical AI.", delay: 0 },
     { action: "pause", delay: COMMAND_DELAY },
 
     // Third command
