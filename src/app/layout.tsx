@@ -3,7 +3,7 @@ import "./globals.css"
 
 export const metadata: Metadata = {
   title: "Drysdale Ventures",
-  description: "Backing software companies from day 0",
+  description: "Backing AI companies from day zero",
   icons: [
     {
       media: "(prefers-color-scheme: light)",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "Drysdale Ventures",
-    description: "Backing software companies from day 0",
+    description: "Backing AI companies from day zero",
     url: "https://drysdale.vc",
     siteName: "Drysdale Ventures",
     images: [
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Drysdale Ventures",
-    description: "Backing software companies from day 0",
+    description: "Backing AI companies from day zero",
     images: ["/opengraph-image.jpg"],
   },
 }

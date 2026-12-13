@@ -134,39 +134,43 @@ export function Terminal({ onNavigate, isActive = true }: TerminalProps) {
     // Second command
     {
       action: "type",
-      content: "> system_core --load modules",
+      content: "> system_core --load layers",
       delay: TYPING_SPEED,
     },
     { action: "pause", delay: RESPONSE_DELAY },
-    { action: "output", content: "Loading modules...", delay: 0 },
+    { action: "output", content: "Loading layers...", delay: 0 },
     { action: "pause", delay: MODULE_DELAY },
     {
       action: "output",
-      content: "'business-solutions' loaded.",
+      content: "'silicon' loaded.",
       delay: MODULE_DELAY,
     },
     { action: "pause", delay: MODULE_DELAY },
     {
       action: "output",
-      content: "'fintech-and-CFO-office' loaded.",
+      content: "'compute' loaded.",
       delay: MODULE_DELAY,
     },
     { action: "pause", delay: MODULE_DELAY },
     {
       action: "output",
-      content: "'consumer-and-gaming' loaded.",
+      content: "'foundation-models' loaded.",
       delay: MODULE_DELAY,
     },
     { action: "pause", delay: MODULE_DELAY },
     {
       action: "output",
-      content: "'tech-for-engineering' loaded.",
+      content: "'agent-enablement' loaded.",
       delay: MODULE_DELAY,
     },
     { action: "pause", delay: MODULE_DELAY },
-    { action: "output", content: "'robotics & hardware' loaded.", delay: MODULE_DELAY },
-    { action: "empty", count: 1, delay: 0 }, // Add an empty line after robotics loaded
-    { action: "output", content: "AI capabilities integrated.", delay: 0 },
+    {
+      action: "output",
+      content: "'applications' loaded.",
+      delay: MODULE_DELAY,
+    },
+    { action: "empty", count: 1, delay: 0 },
+    { action: "output", content: "Software & physical AI full stack covered.", delay: 0 },
     { action: "pause", delay: COMMAND_DELAY },
 
     // Third command
