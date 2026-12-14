@@ -142,19 +142,7 @@ export function Terminal({ onNavigate, isActive = true }: TerminalProps) {
     { action: "pause", delay: MODULE_DELAY },
     {
       action: "output",
-      content: "'silicon' loaded.",
-      delay: MODULE_DELAY,
-    },
-    { action: "pause", delay: MODULE_DELAY },
-    {
-      action: "output",
-      content: "'compute' loaded.",
-      delay: MODULE_DELAY,
-    },
-    { action: "pause", delay: MODULE_DELAY },
-    {
-      action: "output",
-      content: "'foundation-models' loaded.",
+      content: "'applications' loaded.",
       delay: MODULE_DELAY,
     },
     { action: "pause", delay: MODULE_DELAY },
@@ -166,7 +154,19 @@ export function Terminal({ onNavigate, isActive = true }: TerminalProps) {
     { action: "pause", delay: MODULE_DELAY },
     {
       action: "output",
-      content: "'applications' loaded.",
+      content: "'foundation-models' loaded.",
+      delay: MODULE_DELAY,
+    },
+    { action: "pause", delay: MODULE_DELAY },
+    {
+      action: "output",
+      content: "'compute' loaded.",
+      delay: MODULE_DELAY,
+    },
+    { action: "pause", delay: MODULE_DELAY },
+    {
+      action: "output",
+      content: "'silicon' loaded.",
       delay: MODULE_DELAY,
     },
     { action: "empty", count: 1, delay: 0 },
